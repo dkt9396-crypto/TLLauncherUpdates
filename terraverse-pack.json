@@ -1,1 +1,1 @@
-{"version": "0.0.1", "mc": "1.21.11", "loader": "0.20.1", "files": {"mods/fabric-api-0.141.7-1.21.11.jar": "63bcf20cf433fd6eade427be0303827b0b84c2bc48669a40037276c5e339c6be"}, "deny": [""], "min": "0.9.1"}
+{"version": "0.0.2", "mc": "1.21.11", "loader": "0.20.1", "files": {"mods/TerraGate.jar": "6c6cfdf2e9f68e808e653facf7d76f570621a8287b040e982bc5fb30bcf247d3", "mods/fabric-api-0.141.7-1.21.11.jar": "63bcf20cf433fd6eade427be0303827b0b84c2bc48669a40037276c5e339c6be"}, "deny": [""], "min": "1.1.1"}
